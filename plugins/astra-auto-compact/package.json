@@ -1,0 +1,21 @@
+{
+  "name": "astra-auto-compact",
+  "version": "1.0.0",
+  "description": "Automatically compact and resume a Codex CLI thread when GPT-6.3 Astra reaches its 100 model turn limit.",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "qitry",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qitry/astra-auto-compact.git",
+    "directory": "plugins/astra-auto-compact"
+  },
+  "homepage": "https://github.com/qitry/astra-auto-compact#readme",
+  "bugs": "https://github.com/qitry/astra-auto-compact/issues",
+  "keywords": ["codex", "codex-plugin", "astra", "hooks", "context-compaction"],
+  "bin": { "astra-auto-compact": "bin/cli.cjs" },
+  "files": ["bin", "hooks", "marketplace.json", "plugin.json"],
+  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org/" },
+  "engines": { "node": ">=20" },
+  "bundleDependencies": ["ws"],
+  "dependencies": { "ws": "8.23.4" }
+}

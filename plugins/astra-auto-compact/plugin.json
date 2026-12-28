@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "astra-auto-compact",
+  "version": "1.0.0",
+  "description": "Astra 达到 100 轮上限时，自动压缩当前会话并继续未完成的任务。",
+  "extensions": {
+    "com.openai": { "hooks": "./hooks/hooks.json" }
+  }
+}
